@@ -1,4 +1,4 @@
-# Release Notes — zappee.github.io
+# Release Notes
 
 All notable changes to this project are documented in this file.
 
