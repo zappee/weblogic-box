@@ -1,18 +1,18 @@
 ## ☁️ Containerized WebLogic Environment
 
+![GitHub Repo stars](https://img.shields.io/github/stars/zappee/weblogic-box?style=flat)
 ![GitHub top language](https://img.shields.io/github/languages/top/zappee/weblogic-box)
 ![GitHub Issues](https://img.shields.io/github/issues/zappee/weblogic-box)
 ![GitHub Release](https://img.shields.io/github/v/release/zappee/weblogic-box)
 
 #### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/weblogic-box/) ⭐⭐
 
-![GitHub Repo stars](https://img.shields.io/github/stars/zappee/weblogic-box?style=flat)
+<a href="https://www.buymeacoffee.com/zappee" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 ### 1) Overview
 
 **WebLogic Box** is a pre-configured, isolated runtime environment designed to simplify Java EE application deployment on Oracle WebLogic Server without requiring complex local installations.
 It eliminates manual configuration bottlenecks by packaging the server environment inside a reproducible container blueprint.
-
 
 ### 2) A note on timeless architecture
 

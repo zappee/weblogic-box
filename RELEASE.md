@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented in this file.
 
+## [2.2.1] - 30/Nov/2026
+
+### Changed
+* `README.md` documentation update.
+
 ## [2.2.0] - 02/Oct/2026
 
 #### Changed
